@@ -1,0 +1,16 @@
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.exe
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.deps.json
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.runtimeconfig.json
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.runtimeconfig.dev.json
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.dll
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\bin\Debug\net10.0\C# Basics Session05.pdb
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.AssemblyInfo.cs
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.dll
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\refint\C# Basics Session05.dll
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.pdb
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basics Session05.genruntimeconfig.cache
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\ref\C# Basics Session05.dll
+C:\Users\HP\source\repos\C# Basics Session05\C# Basics Session05\obj\Debug\net10.0\C# Basic.F36C672C.Up2Date
